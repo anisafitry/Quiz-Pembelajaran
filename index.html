@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kuis Campuran 15 Soal</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- START SCREEN -->
+  <section id="start" class="card">
+    <h1>🎮 Kuis Campuran</h1>
+    <p class="muted">Latih pengetahuan umum, logika, matematika, dan teknologi.</p>
+
+    <div class="grid">
+      <label class="field">
+        <span>Nama</span>
+        <input id="nama" type="text" placeholder="Tulis nama kamu" />
+      </label>
+
+      <label class="field">
+        <span>Jenis Kelamin</span>
+        <select id="gender">
+          <option value="">Pilih...</option>
+          <option value="Laki-laki">Laki-laki</option>
+          <option value="Perempuan">Perempuan</option>
+          <option value="Lainnya">Lainnya</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Level</span>
+        <select id="level">
+          <option value="easy">Easy (Pemanasan)</option>
+          <option value="medium">Medium (Menantang)</option>
+          <option value="hard">Hard (Expert)</option>
+        </select>
+      </label>
+    </div>
+
+    <button id="btnStart" class="btn btn-primary">Mulai Kuis ➜</button>
+  </section>
+
+  <!-- QUIZ SCREEN -->
+  <section id="quiz" class="card hidden">
+    <div class="hud">
+      <div>Nama: <strong id="hudName">-</strong></div>
+      <div>Level: <strong id="hudLevel">-</strong></div>
+      <div>Soal: <strong id="hudCount">1/15</strong></div>
+      <div>Skor: <strong id="hudScore">0</strong></div>
+    </div>
+
+    <div class="progress"><div id="bar" class="bar"></div></div>
+
+    <h2 id="question" class="q">Pertanyaan...</h2>
+    <div id="answers" class="answers"></div>
+
+    <div class="actions">
+      <button id="btnNext" class="btn" disabled>Soal berikutnya</button>
+      <button id="btnRestart" class="btn hidden">Mulai Ulang</button>
+    </div>
+  </section>
+
+  <!-- POPUP HASIL -->
+  <div id="resultPopup" class="popup hidden">
+    <div class="popup-content">
+      <h2 id="resultTitle">Hasil Kuis</h2>
+      <p id="resultMessage"></p>
+      <button id="btnClosePopup" class="btn">Tutup</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
